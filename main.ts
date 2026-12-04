@@ -4,7 +4,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I read your three paragraphs three times and loved every word, but my thumbs have the emotional range of a vending machine — 'k' is all they have in stock.";
+  "Your three paragraphs deserved a speech, but my thumbs got stage fright — 'k' was their one-letter standing ovation.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
